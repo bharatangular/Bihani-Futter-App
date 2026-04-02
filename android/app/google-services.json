@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "625682987895",
+    "project_id": "bihani-ent",
+    "storage_bucket": "bihani-ent.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625682987895:android:9610f1db675bccd4b9bf72",
+        "android_client_info": {
+          "package_name": "com.bihanient.bihani_ent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkOre9Svof3SWI_A77ac3KBlu5Ckib1gU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
